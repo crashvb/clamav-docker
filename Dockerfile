@@ -14,7 +14,7 @@ LABEL \
 	org.opencontainers.image.url="https://github.com/crashvb/clamav-docker"
 
 # Install packages, download files ...
-RUN docker-apt clamav-daemon clamav-freshclam clamav-milter clamdscan libclamunrar9
+RUN docker-apt clamav-daemon clamav-freshclam clamav-milter clamdscan libclamunrar
 
 # Configure: clamav
 ENV CLAMAV_CONFIG=/etc/clamav CLAMAV_DATA=/var/lib/clamav CLAMAV_UPDATE_INTERVAL=2
